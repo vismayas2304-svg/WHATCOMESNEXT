@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🌟 What Comes Next?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🌟 What Comes Next?</h1>
+
+        <p class="subtitle">
+            Let's learn what happens next!
+        </p>
+
+        <!-- Level and Progress -->
+        <div class="top-info">
+            <span id="level">Level 1</span>
+            <span id="progress">Question 1 of 4</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+        <!-- Question -->
+        <div class="question-box">
+
+            <h2 id="question">
+                What comes next?
+            </h2>
+
+        </div>
+
+        <!-- Voice Controls -->
+        <div class="voice-controls">
+
+            <button id="speak-button">
+                🔊 Listen to Question
+            </button>
+
+            <button id="mute-button">
+                🔇 Mute Voice
+            </button>
+
+        </div>
+
+        <!-- Character / Situation -->
+        <div id="character" class="character">
+            🪥
+        </div>
+
+        <!-- Answer Options -->
+        <div id="options" class="options">
+        </div>
+
+        <!-- Feedback -->
+        <div id="feedback" class="feedback">
+            Choose an answer. Take your time!
+        </div>
+
+        <!-- Score -->
+        <div id="score" class="score">
+            ⭐ Score: 0
+        </div>
+
+        <!-- Next Button -->
+        <button id="next-button" class="next-button" disabled>
+            Next Question →
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
